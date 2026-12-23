@@ -1,0 +1,17 @@
+1. Table 1: shares from counts, base 938
+   25 of 25 agree. passed
+   profession groups add to 938: passed
+   age groups add to 938: passed
+   country groups add to 938: passed
+   years groups add to 938: passed
+2. Users by profession, turned to whole people
+   use_gen: between 207 and 209, printed total 209: passed   {'NHS': (38, 39), 'Schools': (67, 67), 'Universities': (68, 68), 'Social Care': (17, 18), 'Emergency Services': (17, 17)}
+   use_dec: between 89 and 96, printed total 92: passed   {'NHS': (31, 33), 'Schools': (10, 12), 'Universities': (20, 21), 'Social Care': (14, 15), 'Emergency Services': (14, 15)}
+   use_perc: between 73 and 80, printed total 80: passed   {'NHS': (15, 17), 'Schools': (10, 12), 'Universities': (16, 17), 'Social Care': (14, 15), 'Emergency Services': (18, 19)}
+3. ChatGPT by profession
+   whole people: {'NHS': [20], 'Schools': [], 'Universities': [50], 'Social Care': [11], 'Emergency Services': [8]}
+   Schools: nearest whole count used, 43 of 220 = 19.55 (printed 19.6)
+   counts (20, 43, 50, 11, 8) add to 132 (printed 132); F = 13.39 (printed 13.4)
+4. ChatGPT by gender: 634 women; the number of men is not printed; taken here: nobody else named ChatGPT
+   24 combinations agree with both shares; 1 of them give F = 10.5: [(296, 58, 74, 10.49)]
+   with 132 in total: [(296, 58, 74, 10.49)]

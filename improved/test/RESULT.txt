@@ -1,0 +1,32 @@
+Tests on made-up files. They test the code and say nothing about the paper.
+runs from start to end, file 7: passed
+equal to the second calculation, default, file 7: passed
+--dk=drop changes the output and equals the second calculation: passed
+--fig3=all_users changes the output and equals the second calculation: passed
+--admin=points changes the output and equals the second calculation: passed
+--admin=yes_only changes the output and equals the second calculation: passed
+--ttest=equal changes the output and equals the second calculation: passed
+--t_on=scale changes the output and equals the second calculation: passed
+--years=right changes the output and equals the second calculation: passed
+planted: more use in universities, less in emergency services: passed
+planted: users more optimistic: passed
+main output: base is every respondent: passed
+compare.R finds a result for every printed number: passed
+compare.R says no match on made-up answers: passed
+compare.R: 209 of 938 is a match: passed
+compare.R: 210 of 938 and 209 of 930 are inside the band and are no match: passed
+runs from start to end, file 8: passed
+equal to the second calculation, default, file 8: passed
+runs from start to end, file 9: passed
+equal to the second calculation, default, file 9: passed
+four people counted by hand: passed
+stops on an unknown answer: passed
+stops on a repeated id: passed
+stops on a share above 100: passed
+stops on text in a number: passed
+stops on a user with no answer on trust: passed
+stops on use without awareness: passed
+stops on someone under 18: passed
+stops on an unknown profession: passed
+stops on an empty awareness answer: passed
+stops on an unknown switch: passed

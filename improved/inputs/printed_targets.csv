@@ -1,0 +1,115 @@
+item,group,printed,decimals,place
+use_any,all,32.62,2,Table 1
+use_gen,all,22.28,2,Table 1 (main output)
+use_dec,all,9.81,2,Table 1
+use_perc,all,8.53,2,Table 1
+n_use_any,all,306,0,Table 1
+n_use_gen,all,209,0,Table 1
+n_use_dec,all,92,0,Table 1
+n_use_perc,all,80,0,Table 1
+n_gender,Female,634,0,Table 1
+n_age,Under 30,180,0,Table 1
+n_age,30-34,174,0,Table 1
+n_age,35-39,165,0,Table 1
+n_age,40-44,129,0,Table 1
+n_age,45-49,81,0,Table 1
+n_age,50-59,151,0,Table 1
+n_age,60 and over,58,0,Table 1
+n_profession,NHS,228,0,Table 1
+n_profession,Schools,220,0,Table 1
+n_profession,Universities,187,0,Table 1
+n_profession,Social Care,160,0,Table 1
+n_profession,Emergency Services,143,0,Table 1
+n_country,England,788,0,Table 1
+n_country,Scotland,85,0,Table 1
+n_country,Northern Ireland,22,0,Table 1
+n_country,Wales,43,0,Table 1
+n_years,0-5,262,0,Table 1
+n_years,5-10,235,0,Table 1
+n_years,10-20,262,0,Table 1
+n_years,20+,179,0,Table 1
+aware_gen,all,45,0,abstract
+use_gen,Universities,36.4,1,section 4
+use_gen,Schools,30.5,1,section 4
+use_gen,NHS,17,0,section 4 and Figure 1
+use_gen,Emergency Services,12,0,section 4 and Figure 1
+use_gen,Social Care,11,0,section 4 and Figure 1
+aware_gen,Universities,70,0,Figure 1 (label read by eye)
+aware_gen,Schools,58,0,Figure 1 (label read by eye)
+aware_gen,Social Care,36,0,Figure 1 (label read by eye)
+aware_gen,NHS,34,0,Figure 1 (label read by eye)
+aware_gen,Emergency Services,25,0,Figure 1 (label read by eye)
+use_dec,Universities,11,0,Figure 1 (label read by eye)
+use_dec,Schools,5,0,Figure 1 (label read by eye)
+use_dec,Social Care,9,0,Figure 1 (label read by eye)
+use_dec,NHS,14,0,Figure 1 (label read by eye)
+use_dec,Emergency Services,10,0,Figure 1 (label read by eye)
+aware_dec,Universities,37,0,Figure 1 (label read by eye)
+aware_dec,Schools,16,0,Figure 1 (label read by eye)
+aware_dec,Social Care,24,0,Figure 1 (label read by eye)
+aware_dec,NHS,46,0,Figure 1 (label read by eye)
+aware_dec,Emergency Services,29,0,Figure 1 (label read by eye)
+use_perc,Universities,9,0,Figure 1 (label read by eye)
+use_perc,Schools,5,0,Figure 1 (label read by eye)
+use_perc,Social Care,9,0,Figure 1 (label read by eye)
+use_perc,NHS,7,0,Figure 1 (label read by eye)
+use_perc,Emergency Services,13,0,Figure 1 (label read by eye)
+aware_perc,Universities,32,0,Figure 1 (label read by eye)
+aware_perc,Schools,17,0,Figure 1 (label read by eye)
+aware_perc,Social Care,26,0,Figure 1 (label read by eye)
+aware_perc,NHS,22,0,Figure 1 (label read by eye)
+aware_perc,Emergency Services,42,0,Figure 1 (label read by eye)
+n_chatgpt,all,132,0,section 4
+chatgpt,Universities,26.7,1,section 4
+chatgpt,Schools,19.6,1,section 4
+chatgpt,Emergency Services,5.6,1,section 4
+chatgpt,NHS,8.8,1,section 4
+chatgpt,Social Care,6.9,1,section 4
+chatgpt,Male,19.6,1,section 4
+chatgpt,Female,11.7,1,section 4
+F_chatgpt_profession,all,13.4,1,section 4
+F_chatgpt_gender,all,10.5,1,section 4
+productivity_agree,Social Care,81,0,Figure 2 (label read by eye)
+productivity_middle,Social Care,19,0,Figure 2 (label read by eye)
+productivity_disagree,Social Care,0,0,Figure 2 (label read by eye)
+productivity_agree,Schools,78,0,Figure 2 (label read by eye)
+productivity_middle,Schools,18,0,Figure 2 (label read by eye)
+productivity_disagree,Schools,4,0,Figure 2 (label read by eye)
+productivity_agree,NHS,77,0,Figure 2 (label read by eye)
+productivity_middle,NHS,9,0,Figure 2 (label read by eye)
+productivity_disagree,NHS,14,0,Figure 2 (label read by eye)
+productivity_agree,Universities,74,0,Figure 2 (label read by eye)
+productivity_middle,Universities,14,0,Figure 2 (label read by eye)
+productivity_disagree,Universities,12,0,Figure 2 (label read by eye)
+productivity_agree,Emergency Services,72,0,Figure 2 (label read by eye)
+productivity_middle,Emergency Services,21,0,Figure 2 (label read by eye)
+productivity_disagree,Emergency Services,7,0,Figure 2 (label read by eye)
+admin_change,Social Care,-15,0,Figure 2 (label read by eye)
+admin_change,Schools,-10,0,Figure 2 (label read by eye)
+admin_change,NHS,-19,0,Figure 2 (label read by eye)
+admin_change,Universities,-17,0,Figure 2 (label read by eye)
+admin_change,Emergency Services,-17,0,Figure 2 (label read by eye)
+risks_agree,GenAI users,78,0,Figure 3 (label read by eye)
+risks_middle,GenAI users,9,0,Figure 3 (label read by eye)
+risks_disagree,GenAI users,13,0,Figure 3 (label read by eye)
+understand_agree,GenAI users,66,0,Figure 3 (label read by eye)
+understand_middle,GenAI users,14,0,Figure 3 (label read by eye)
+understand_disagree,GenAI users,21,0,Figure 3 (label read by eye)
+trust_agree,GenAI users,61,0,Figure 3 (label read by eye)
+trust_middle,GenAI users,28,0,Figure 3 (label read by eye)
+trust_disagree,GenAI users,11,0,Figure 3 (label read by eye)
+accountable_agree,GenAI users,53,0,Figure 3 (label read by eye)
+accountable_middle,GenAI users,16,0,Figure 3 (label read by eye)
+accountable_disagree,GenAI users,32,0,Figure 3 (label read by eye)
+guidance_agree,GenAI users,32,0,Figure 3 (label read by eye)
+guidance_middle,GenAI users,10,0,Figure 3 (label read by eye)
+guidance_disagree,GenAI users,57,0,Figure 3 (label read by eye)
+replace_agree,all,16,0,section 4
+replace_agree,Universities,25,0,section 4
+missing_out_agree,all,76,0,section 4
+missing_out_agree,GenAI users,85,0,section 4
+missing_out_agree,Not GenAI users,73,0,section 4
+optimistic_agree,GenAI users,86,0,section 4
+optimistic_agree,Not GenAI users,72,0,section 4
+t_optimistic,all,4.42,2,section 4
+t_missing_out,all,3.65,2,section 4

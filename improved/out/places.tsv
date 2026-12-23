@@ -1,0 +1,12 @@
+place	date	what	result
+DataCite (Harvard Dataverse, openICPSR, Zenodo, Dryad, figshare)	2026-12-23	title, first two authors, DOI	no candidate
+Zenodo	2026-12-23	first author's name	6 records, none of this study; one holds a different survey by two of the authors (10.5281/zenodo.15182484)
+GitHub	2026-12-23	two repository searches; the Turing Institute's account; accounts found for co-authors	nothing
+Hugging Face	2026-12-23	datasets, public sector generative	nothing
+Crossref and OpenAlex	2026-12-23	the DOI	no related item; no copy besides the journal and arXiv
+arXiv source of the draft	2026-12-23	all files	text and four images, no data
+arXiv 2611.16102, follow-up by three of the authors	2026-12-23	full text	no link to data or code
+Web search	2026-12-23	two on the study, one for a public stand-in	no materials; no public answers of a similar survey
+Turing Institute's page of the study	2026-12-23	one request	refused the script (403)
+Publisher's page	2026-12-22 and 2026-12-23	one request each	refused the script (403)
+OSF	2026-12-22	title	no answer; not asked again
