@@ -5,8 +5,8 @@
 | Study | Generative AI is already widespread in the public sector: evidence from a survey of UK public sector professionals |
 | Authors | Jonathan Bright, Florence E. Enock, Saba Esnaashari, John Francis, Youmna Hashem and Deborah Morgan, 2025 |
 | Version used | The draft of January 2024, https://arxiv.org/abs/2401.01291. The journal version (https://doi.org/10.1145/3700140) was not seen |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper, never run on the survey's answers; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper, never run on the survey's answers; mark "our code" |
 | Date | 23 December 2026 (searches, code, checks, second check) |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), one agent for the plan and the code, another for the second check, under the census project's improvement protocol |
 | Cost | 3.69 dollars at API list prices: 2.09 for the searches, the code and its checks and 1.60 for the second check and this repository |
@@ -14,7 +14,7 @@
 ## 1. Summary
 The draft describes the survey and prints its results, and gives neither the answers nor the code. This folder adds code that goes from the
 answers to Table 1, Figures 1 to 3 and most tests in the text, and checks of the printed numbers against each other. **The code has never run on the
-authors' answers.** The score moves from 3 to 4 of 7: the method now exists as code. The result was not reproduced.
+authors' answers.** The score moves from 2 to 3 of 6: the method now exists as code. The result was not reproduced.
 
 ## 2. What the authors published
 The article and its draft, with the survey procedure in Appendix A.1. The draft has no statement on data or code. Places searched on 22 and 23
